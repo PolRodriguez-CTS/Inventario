@@ -15,4 +15,4 @@ MonoBehaviour:
   itemName: Phantom
   itemDescription: "Riflillo rapid\xEDn"
   itemSellPrice: 2900
-  itemSprite: {fileID: 0}
+  itemSprite: {fileID: -5177388603050735206, guid: 8884154dfe85442a3a3578be807dbcdf, type: 3}
